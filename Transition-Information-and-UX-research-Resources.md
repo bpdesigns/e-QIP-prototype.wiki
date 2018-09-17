@@ -1,13 +1,15 @@
+_Links in this doc are restricted. Reach out to @michaelccata for access._
+
+## Origin story
+
+OPM was the target of a data breach between 2014 and March 2015. As a result, OPM’s Federal Investigative Service (FIS) became NBIB, National Background Investigation Bureau. A memo was issued that gave DoD (specifically DISA) responsibility to build and maintain all new NBIB IT systems. However, OPM is still responsible for existing NBIB systems. In early 2016, OPM’s CIO shop began discussions with TTS to use the Agile BPA to re-design e-QIP. DISA and PAC stakeholders were involved with the project from its inception. Mid-2016, OPM signed a tripartite IAA with TTS (and FAS AAS) to help find a great vendor to help them rebuild the applicant-facing portion of e-QIP, now known as eApp. TTS’s IAA for eApp is with OPM because NBIB didn’t yet exist when the project began, but DISA assumed product ownership for this effort in FY17. September 2017, DISA signed a second IAA with TTS to help determine the path forward to replace the agency-side portion of e-QIP that federal agency representatives use to track their personnel and contractors through the background investigation process.
+
 ## Project Summary 
 * e-QIP/ vision and roadmap ([2017 slides](https://docs.google.com/presentation/d/1XhNsSHiPWJ_hVwGvk1f92kksOOznNlbA2_IiTEuLCxc/edit#slide=id.g24ab9d9241_0_198))
 * Investigations process [overview](https://docs.google.com/document/d/1_IebSuVgu9DpK5s2rP_6lsrIqjRN03t1pfLuTVf_Wqg/edit?usp=sharing) (starts on page 3)
 * Collected project resources [page](https://docs.google.com/document/d/1eYZrJGM8HWYkIqqQgNsbSyCS-0n7N5_HyXOcUxGAcYk/edit)
 * DISA Project [Glossary](https://docs.google.com/document/d/1NCqgYSvclOaTMQntYC2zKSGlqH1ACROrdfv4djcW1jc/edit#)
 * List of new feature ideas ([slides](https://docs.google.com/presentation/d/1DfkZDw2BDTRNZ1Vh9cqKYJPDnLmFRGnKgBXnRURjbUk/edit#slide=id.g41da875f50_0_203))
-
-## Origin story
-
-OPM was the target of a data breach between 2014 and March 2015. As a result, OPM’s Federal Investigative Service (FIS) became NBIB, National Background Investigation Bureau. A memo was issued that gave DoD (specifically DISA) responsibility to build and maintain all new NBIB IT systems. However, OPM is still responsible for existing NBIB systems. In early 2016, OPM’s CIO shop began discussions with TTS to use the Agile BPA to re-design e-QIP. DISA and PAC stakeholders were involved with the project from its inception. Mid-2016, OPM signed a tripartite IAA with TTS (and FAS AAS) to help find a great vendor to help them rebuild the applicant-facing portion of e-QIP, now known as eApp. TTS’s IAA for eApp is with OPM because NBIB didn’t yet exist when the project began, but DISA assumed product ownership for this effort in FY17. September 2017, DISA signed a second IAA with TTS to help determine the path forward to replace the agency-side portion of e-QIP that federal agency representatives use to track their personnel and contractors through the background investigation process.
 
 ## Maps
 * Initial 2017 Mapping of some process journeys after talking with those users and visiting several Army/DOD processing facilities. ([pdf](https://drive.google.com/open?id=1X3AhAtfrGfExG7CMyeJzrZYMsItnMVup))
@@ -38,6 +40,11 @@ Interviews with current eQIP agency users and their themes and pain points. ([mu
 In the past we’ve done a mix of usertesting.com and in person or video usability testing (roughly 5-7 users a sprint). Occasionally this has included people who use screenreaders but we have not done a large push to research this audience. Users and devices have not been part of research segmentation in the past, but its recommended that in the future there is very intentional and segment by device, usability, technical competency, contractor vs. federal hire, pc vs mac, etc.
 
 ## Feedback collection options
-* Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
-** A version of this form could always be attached on final page in eApp after an applicant submits their form for continued qualitative data collection and usability testers
+### Pilot Feedback
 * 3 Question [form](https://docs.google.com/forms/d/1-RYVr02SOb241aQStkgMSSofXOSQ9EcF53Hefmx9VeI/edit)
+
+### Continual Qualitative Collection
+* Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
+* A version of this form could always be attached on final page in eApp after an applicant submits their form for continued qualitative data collection and usability testers
+
+
