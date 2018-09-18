@@ -20,10 +20,10 @@ OPM was the target of a data breach between 2014 and March 2015. As a result, OP
 
 ## Interviews & Insights
 
-### 2107 Initial Research
-Interviews with current eQIP agency users and their themes and pain points. ([mural](https://app.mural.co/t/gsa6/m/gsa6/1536865761493/0cd658b3542d4a849e9fc21e21379f2096549b8f))
+**2107 Initial Research**
+* Interviews with current eQIP agency users and their themes and pain points. ([mural](https://app.mural.co/t/gsa6/m/gsa6/1536865761493/0cd658b3542d4a849e9fc21e21379f2096549b8f))
 
-### Summer 2018 Research
+**Summer 2018 Research**
 * UX Research Update ([slides](https://docs.google.com/presentation/d/18qgGo4UUg1_S0FvbDnnCGxgGcVC9fD9Sde-nfnP9iug/edit?usp=sharing))
 * Collected Insights from Agency users ([mural](https://app.mural.co/invitation/mural/gsa6/1534277652750?sender=benjaminpeterson3332&key=b5c9b1dc-d35f-4046-9554-d81a3ff24fea))
 * Collected Insights from Applicant users ([mural](https://app.mural.co/invitation/mural/gsa6/1534277652750?sender=benjaminpeterson3332&key=b5c9b1dc-d35f-4046-9554-d81a3ff24fea))
@@ -38,13 +38,13 @@ Interviews with current eQIP agency users and their themes and pain points. ([mu
 * [Mural](https://app.mural.co/invitation/mural/gsa6/1536701950874?sender=benjaminpeterson3332&key=b21dd888-d849-4d98-a7a9-266702dafa4d)
 * Participant [Spreadsheet](https://docs.google.com/spreadsheets/d/1k3s1MzK79XhK8KvHCT9zXxAW7CI7BGTfXWV-e6vdjRU/edit?usp=sharing) (restricted access)
 
-### Testing Notes
+**Testing Notes**
 In the past we’ve done a mix of usertesting.com and in person or video usability testing (roughly 5-7 users a sprint). Occasionally this has included people who use screenreaders but we have not done a large push to research this audience. Users and devices have not been part of research segmentation in the past, but its recommended that in the future there is very intentional and segment by device, usability, technical competency, contractor vs. federal hire, pc vs mac, etc.
 
 ## Feedback collection options
-### Pilot Feedback
+**Pilot Feedback**
 * 3 Question [form](https://docs.google.com/forms/d/1-RYVr02SOb241aQStkgMSSofXOSQ9EcF53Hefmx9VeI/edit)
 
-### Continual Qualitative Collection
+**Continual Qualitative Collection**
 * Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
 * A version of this form could always be attached on final page in eApp after an applicant submits their form for continued qualitative data collection and usability testers
