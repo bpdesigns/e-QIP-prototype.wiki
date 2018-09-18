@@ -15,6 +15,6 @@
 * Agencies can see data applicant progress so that they can balance workload and refine their process. 
 * Applicants can view the status of their application so that they know when they’re done and what’s next.
 ### Amendments to submitted application
-* There should be a way for an applicant to add documents and comments to their eApp account at any time. 
+* There should be a way for an applicant to add documents and comments to their eApp account at any time. (this is proposing a living eApp account where a person's background data lives and is updated.) 
 ### Attachments
 * Should be allowed at any time 
