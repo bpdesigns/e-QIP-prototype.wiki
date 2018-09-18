@@ -46,8 +46,8 @@
 * In text fields, the default is to leave fields blank and have supporting text as the title of the field or in the helptext
 
 ### Be able to fully complete the requirements of the SF-86
-* a person must be able to fill out and complete the form even if eApp flags their true information as false.
-* Add a comment for any field
+* a person must be able to fill out and complete the form even if eApp flags their true information as false. (note: this doesn't happen now but maybe we need some kind of override at the end that allows submission regardless of validation errors eApp throws up)
+* Add a comment for any field (note: this doesn't happen in eApp right now. But worth considering)
 
 ### Minimize hassle
 * Applicants should only need to fill out a particular piece of information once
